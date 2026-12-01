@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "devforge-ai",
+  "version": "0.1.2",
+  "description": "An all-in-one developer assistant for code understanding, debugging, refactoring, architecture, and technical documentation across 18 programming languages.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DevForge AI",
+        "shortDescription": "AI coding copilot",
+        "longDescription": "A skills-based developer assistant for understanding, debugging, reviewing, refactoring, and documenting code. Supports Python, JavaScript, TypeScript, HTML, CSS, Java, C, C++, C#, PHP, SQL, Bash, Go, Rust, Kotlin, Swift, Dart, and Ruby. It can help design projects, explain APIs, review defensive security practices, and prepare GitHub workflows. It does not execute code or access local files, GitHub repositories, or external services unless a separate authorized integration is connected.",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Code analysis",
+          "Debugging",
+          "Documentation"
+        ],
+        "defaultPrompt": [
+          "Analyze this code and explain its structure and potential issues.",
+          "Help me debug this error and propose a safe fix.",
+          "Design a maintainable architecture for my project."
+        ],
+        "logo": "assets/devforge-ai-icon.png",
+        "composerIcon": "assets/devforge-ai-icon.png",
+        "logoDark": "assets/devforge-ai-icon-dark.png",
+        "composerIconDark": "assets/devforge-ai-icon-dark.png"
+      }
+    }
+  },
+  "keywords": [
+    "developer-tools",
+    "ai-coding-assistant",
+    "code-review",
+    "debugging",
+    "refactoring",
+    "software-architecture",
+    "technical-documentation",
+    "python",
+    "javascript",
+    "typescript",
+    "secure-coding"
+  ]
+}
